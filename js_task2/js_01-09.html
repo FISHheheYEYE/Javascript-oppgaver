@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const by = "kristiansand"
+        const osttype = "ost"
+        const gress = "gress"
+        const spill = "roblox"
+        const yt = "damai"
+        let riktig = 0
+        
+        let svar1 = prompt("Hva er favorit by?")
+        if( svar1 === by){
+            console.log("Nr 1 riktig");
+            riktig = riktig + 1
+        }
+
+        let svar2 = prompt("Hva er favorit ost?")
+        if( svar2 === osttype){
+            console.log("Nr 2 riktig");
+            riktig = riktig + 1
+        }
+        let svar3 = prompt("Hva er favorit gress?")
+        if( svar3 === gress){
+            console.log("Nr 3 riktig");
+            riktig = riktig + 1
+        }
+        let svar4 = prompt("Hva er favorit spill?")
+        if( svar4 === spill){
+            console.log("Nr 4 riktig");
+            riktig = riktig + 1
+        }
+        let svar5 = prompt("Hva er favorit yt?")
+        if( svar5 === yt){
+            console.log("Nr 5 riktig");
+            riktig = riktig + 1
+        }
+        if(riktig === 5){
+            document.write("Du fikk " + riktig + " riktig")
+        }
+        else{
+            document.write("Du fikk ikke nokk riktig")
+        }
+    </script>
+</body>
+</html>
